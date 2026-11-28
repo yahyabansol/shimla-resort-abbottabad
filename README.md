@@ -69,12 +69,6 @@ A production-quality, responsive website designed for **Shimla Resort Abbottabad
 ## 🚀 Running the Project
 
 ```bash
-# Navigate to the project directory
-cd "C:\Users\Admin\.gemini\antigravity\scratch\shimla-resort-abbottabad"
-
-# Install dependencies (if not already installed)
-npm install
-
 # Start the Vite development server
 npm run dev
 
