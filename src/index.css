@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --forest: #123D2B;
+    --evergreen: #09291F;
+    --primary-green: #176342;
+    --pure-white: #FFFFFF;
+    --soft-ivory: #F7F8F4;
+    --muted-sage: #DDE7DE;
+    --text-charcoal: #26342D;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+
+  h1, h2, h3, .font-serif {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+  }
+}
+
+/* Custom utility classes for brand colors and accents */
+.bg-forest { background-color: #123D2B; }
+.bg-evergreen { background-color: #09291F; }
+.bg-primary-green { background-color: #176342; }
+.bg-soft-ivory { background-color: #F7F8F4; }
+.bg-muted-sage { background-color: #DDE7DE; }
+
+.text-forest { color: #123D2B; }
+.text-evergreen { color: #09291F; }
+.text-primary-green { color: #176342; }
+.text-muted-sage { color: #DDE7DE; }
+.text-charcoal { color: #26342D; }
+
+.border-forest { border-color: #123D2B; }
+.border-primary-green { border-color: #176342; }
+.border-muted-sage { border-color: #DDE7DE; }
+
+/* Subtle custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F7F8F4;
+}
+::-webkit-scrollbar-thumb {
+  background: #176342;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #123D2B;
+}
