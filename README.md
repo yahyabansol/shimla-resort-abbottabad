@@ -1,4 +1,4 @@
-# Shimla Resort Abbottabad — Official Website
+# Shimla Resort Abbottabad 
 
 A production-quality, responsive website designed for **Shimla Resort Abbottabad, Khyber Pakhtunkhwa, Pakistan**. Built with an editorial aesthetic for a mountain retreat, prioritizing atmospheric visual quality, verified facilities, honest guest information, and booking inquiry functionality.
 
